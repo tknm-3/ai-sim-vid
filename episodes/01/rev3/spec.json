@@ -1,0 +1,11 @@
+{
+  "structure": "Takabisha, Fuji-Q Highland. Reversed side elevation of the main drop.",
+  "height_m": 43, "angle_deg": 121, "base_m": 1.0, "approach_m": 4.0,
+  "radii_m": [21, 14.5, 7, 3.8, 3], "counter_slope_m": 3.1, "shoulder_deg": 38,
+  "dock_stop_m": 2.4, "transfer_m": 2.65, "rest_s": 0.35, "transfer_s": 0.80, "confirm_s": 0.5,
+  "mass_kg": 9.5, "per_pizza_kg": 0.5, "load": 1, "holdout": 8,
+  "g": 9.81, "mu": 1.0, "rr": 0.012, "total_force_N": 210, "limiter_mps": 4.8,
+  "pinch_grid_N": [10, 260, 10], "hz": 300, "other_hz": [600,1200],
+  "select": "First preload with a successful one-pizza upper-drive delivery. Freeze it across loads and drives.",
+  "test": "Run both drive layouts once on eight pizzas at the frozen preload. Never choose or adjust from that test."
+}
