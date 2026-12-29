@@ -97,7 +97,7 @@ def small_top(f,title,meta='',shade=SUN):
         f.box(w-ww-44 if f.V else 855,29,ww,h-6,PAPER,10,5)
         f.word(w-ww/2-44 if f.V else 855+ww/2,26+h/2,meta,40,INK,limit=ww-30)
 
-def HUD(f,k,r,end=False,goal=False,win=False):
+def HUD(f,k,r,end=False,goal=False,win=False,close=False):
     v=f.V
     st=OUT[k]
     x=216 if v else 264
@@ -125,7 +125,7 @@ def HUD(f,k,r,end=False,goal=False,win=False):
         f.sticker(f.w*.42 if not v else 524,434 if v else 255,'121°',265,75)
     if end:
         txt=tr(f,'配達完了！','DELIVERED!') if win else tr(f,'レール離脱','OFF TRACK')
-        f.sticker(338 if v else 654,508 if v else 592,txt,511 if v else 486,72 if v else 62,SEA if win else SUN,angle=-7)
+        f.sticker(286 if v else 654,(1204 if not (win or close) else 484) if v else 592,txt,431 if v else 486,72 if v else 62,SEA if win else SUN,angle=-7)
 
 def race(f,k,t,rate=1,title=None,style='normal',result=True):
     v=f.V
@@ -158,7 +158,7 @@ def race(f,k,t,rate=1,title=None,style='normal',result=True):
         f.sticker(531 if v else 498,460 if v else 476,tr(f,'逆走で届けろ！','DELIVER UPHILL!'),655,71,PAPER,angle=-4)
     else:
         end=t>=tm-.0001 and result
-        HUD(f,k,r,end,False,OUT[k]['status']=='clear')
+        HUD(f,k,r,end,False,OUT[k]['status']=='clear',style=='close')
 
 def split(f,t,early=False,out=False):
     v=f.V
@@ -202,7 +202,7 @@ def split(f,t,early=False,out=False):
     pace=tr(f,'停止','HOLD') if out else ('×0.25' if early else '×1')
     small_top(f,tr(f,'同じ時刻に一速へ','SAME SHIFT TIME') if early else tr(f,'再戦   助走 12 m','REMATCH   12 m'),('1.975 s' if early and out else pace))
     if not early and out:
-        f.sticker(541 if v else 1550,735 if v else 71,tr(f,'差は 0.11 秒','0.11 s GAP'),390,52,SUN,angle=-3)
+        f.sticker(652 if v else 1550,735 if v else 71,tr(f,'差は 0.11 秒','0.11 s GAP'),390,52,SUN,angle=-3)
 
 def dialogue(f,key,gt,amp,words,credit=False):
     # Voice identity is carried by casting, phrasing and cadence only.
