@@ -52,6 +52,8 @@ def run(limit,pol,hz=HZ,record=False):
         x,y,a,k=route(s)
         peak=max(peak,y)
         upper=PRESS+mass*(G*cos(a)+v*v*k)
+        # Only record the first segment of rollback while upper contact is still valid.
+        if upper<0 and fail is not None:break
         assert upper>=0
         drag=C['rr']*(upper+PRESS)
         share=pol[observe(upper)]/10
