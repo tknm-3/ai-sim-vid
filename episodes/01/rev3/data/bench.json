@@ -1,0 +1,51 @@
+{
+  "minimum": {
+    "fixed0": null,
+    "fixed10": null,
+    "fixed20": 175,
+    "fixed30": 135,
+    "fixed40": 130,
+    "fixed50": 125,
+    "fixed60": 125,
+    "fixed70": 125,
+    "fixed80": 125,
+    "fixed90": 125,
+    "fixed100": null,
+    "23": 125,
+    "41": 125,
+    "57": 125,
+    "102": 125,
+    "314": 125
+  },
+  "display": {
+    "half": {
+      "mode": "dual",
+      "lower_N": 120,
+      "pizzas": 8,
+      "mass_kg": 13.5,
+      "hz": 300,
+      "limit_N": 125,
+      "status": "delivered",
+      "peak_m": 43,
+      "stall_s": null,
+      "stop_s": 17.746666666666666,
+      "box_on_shelf_s": 18.89666666666667,
+      "end_s": 19.39666666666667
+    },
+    "ai": {
+      "mode": "dual",
+      "lower_N": 120,
+      "pizzas": 8,
+      "mass_kg": 13.5,
+      "hz": 300,
+      "limit_N": 125,
+      "status": "delivered",
+      "peak_m": 43,
+      "stall_s": null,
+      "stop_s": 16.240000000000002,
+      "box_on_shelf_s": 17.393333333333334,
+      "end_s": 17.893333333333334
+    }
+  },
+  "limit": 125
+}

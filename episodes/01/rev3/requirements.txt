@@ -1,0 +1,8 @@
+-r ../requirements.txt
+skia-python==138.0
+pybind11==3.1.0
+kokoro-onnx==0.7.0
+onnxruntime==1.32.0
+phonemizer==3.6.0
+espeakng-loader==0.2.4
+av==16.1.0
