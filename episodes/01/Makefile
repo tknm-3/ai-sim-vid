@@ -15,6 +15,7 @@ experiment: step.so
 	python -u search.py experiment | tee logs/experiment-run.txt
 evaluate: step.so
 	python evaluate.py
+	python diagnose.py
 render:
 	python narrate.py
 	python edit.py

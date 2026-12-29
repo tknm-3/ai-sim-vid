@@ -1,0 +1,50 @@
+evo 1711 25 best/median 14.958 11.478
+evo 1711 50 best/median 15.687 12.027
+evo 1711 75 best/median 17.814 14.276
+evo 1711 100 best/median 19.439 15.121
+evo 1711 best 19.438830558053155 invalid 0 wall_s 42.81
+random 1711 25 best/median 7.995 0.243
+random 1711 50 best/median 9.227 0.299
+random 1711 75 best/median 9.765 0.158
+random 1711 100 best/median 7.494 0.234
+random 1711 best 12.09386675482373 invalid 0 wall_s 48.56
+evo 2903 25 best/median 14.684 10.38
+evo 2903 50 best/median 15.451 12.531
+evo 2903 75 best/median 19.048 14.605
+evo 2903 100 best/median 19.542 15.42
+evo 2903 best 19.541630125621257 invalid 0 wall_s 38.79
+random 2903 25 best/median 10.414 0.272
+random 2903 50 best/median 10.775 0.285
+random 2903 75 best/median 9.645 0.214
+random 2903 100 best/median 7.484 0.238
+random 2903 best 13.236960439152753 invalid 0 wall_s 63.61
+evo 4537 25 best/median 14.123 11.26
+evo 4537 50 best/median 16.108 12.954
+evo 4537 75 best/median 16.358 12.593
+evo 4537 100 best/median 16.385 12.934
+evo 4537 best 16.385137714166348 invalid 0 wall_s 55.33
+random 4537 25 best/median 7.955 0.201
+random 4537 50 best/median 9.768 0.282
+random 4537 75 best/median 7.981 0.296
+random 4537 100 best/median 10.962 0.244
+random 4537 best 11.60073411649212 invalid 0 wall_s 57.62
+evo 6911 25 best/median 14.669 11.692
+evo 6911 50 best/median 15.735 12.514
+evo 6911 75 best/median 16.957 14.225
+evo 6911 100 best/median 16.958 14.405
+evo 6911 best 16.958269998948378 invalid 0 wall_s 38.7
+random 6911 25 best/median 8.816 0.275
+random 6911 50 best/median 5.687 0.131
+random 6911 75 best/median 9.552 0.247
+random 6911 100 best/median 9.359 0.255
+random 6911 best 11.403842653892369 invalid 0 wall_s 39.13
+evo 8821 25 best/median 13.689 10.452
+evo 8821 50 best/median 14.979 12.476
+evo 8821 75 best/median 15.423 13.033
+evo 8821 100 best/median 16.457 13.8
+evo 8821 best 16.456800249423765 invalid 0 wall_s 50.96
+random 8821 25 best/median 9.343 0.128
+random 8821 50 best/median 9.111 0.133
+random 8821 75 best/median 8.506 0.249
+random 8821 100 best/median 7.616 0.211
+random 8821 best 11.70019150218439 invalid 0 wall_s 53.81
