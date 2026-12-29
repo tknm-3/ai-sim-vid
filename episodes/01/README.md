@@ -10,11 +10,12 @@ python -m pip install -r requirements-render.txt
 make smoke
 make experiment
 make evaluate
+python voice_setup.py
 make render
 make check
 ```
 
-既存の測定を再利用する場合、同じ Python ビルドと設定が必要。再測定時は作業用コピーで data と logs を別名に退避する。異なるコードや設定を混ぜると停止する。途中再開の単位は方式ごとの1試行。並列度は `WORKERS=4 make experiment` で指定する。手動で Python のみで動かす場合は step.so を作らず実行できるが、速度は低下する。
+既存の測定を再利用する場合、同じ Python ビルドと設定が必要。厳密なバージョンは data/protocol.json を参照。異なるビルドの場合は data と logs を別名に退避してから全行程を行い、この回の台本の数値と異なる場合は結果に沿って調整する。再測定時は作業用コピーで data と logs を別名に退避する。異なるコードや設定を混ぜると停止する。途中再開の単位は方式ごとの1試行。並列度は `WORKERS=4 make experiment` で指定する。手動で Python のみで動かす場合は step.so を作らず実行できるが、速度は低下する。
 
 ## 設計
 
@@ -37,3 +38,12 @@ make check
 [刻みと初期角の追試](data/sensitivity.csv)で、第2試行の進化案と正十二角形を比較した。1/180秒では0°と11°で進化案が約16cmと14cm後ろ、23°だけ約49cm前。平均で6.32cmのリードになった。1/360、1/720、1/1440秒では同じ3角の平均差が −3.70、−6.66、−4.31cm。追加の5°、17°、29°も記録した。最初の3角での最大接触の重なりは7.10mmから0.80mmへ減った。角の接触を離散時間で処理する影響と整合するが、単独の原因とは断定できない。主結果の正十二角形との僅差には勝敗を付けない。真円の参考首位、各試行での進化対ランダムの順は半分・4分の1刻みでも変わらない。
 
 本番は4ワーカーで489.34秒（試写出力や音声処理の一部と同時実行）。予備実験の単独1走平均5.39ms、4並列480走0.96秒からの予測は384秒。予測と実績を区別する。
+
+## 音声と動画
+
+- Python 版 VOICEVOX Core 0.17.2、CPU版 VOICEVOX ONNX Runtime 1.17.3、VVM 0.17.1 の 0.vvm、Open JTalk 辞書1.11。voice_setup.py は配布物の SHA-256 を確認し、リポジトリ内の .local に展開する。モデル、辞書、音声素材は Git の対象外。
+- ナレーションは **VOICEVOX:四国めたん**（ノーマル、style 2）。[ソフトウェア規約](https://voicevox.hiroshiba.jp/term/) と [音源規約](https://zunko.jp/con_ongen_kiyaku.html) および [VVM規約](https://github.com/VOICEVOX/voicevox_vvm/blob/0.17.1/README.md) に従い、利用時にはクレジットを維持する。第三者に利用を認める場合も同じ条件を引き継ぐ。本作は科学実験の解説。外部音源、楽曲、効果音、人物映像は使用していない。
+- intro.py、story.py、script.py が日英の台詞と読み、narrate.py が発話の長さに基づくタイムラインを作る。art.py が共通描画、edit.py と panels.py が各カット、thumbs.py が実測形状を使ったサムネイルを担当する。build に書き出す。音声設定を変えた場合は narrate.py のキャッシュ識別子も更新する。
+- `make check` は試写を含む4ファイルを全編デコードし、解像度、フレーム数、音声、字幕の時刻、元の音との波形相関、再生データ、CSVから読み取った数値と描画ラベルの対応を検査する。実測時の結果は logs/check.txt 参照。
+- `python bundle.py build/review` はこのディレクトリから検収後に実行する。Git管理ファイルと生成物を同梱し、確認ページを生成する。`python preview.py build/review` はポート3000で配信する。認証がある非公開環境だけで使い、インターネットには直接公開しない。
+- 公開時は [投稿用テキスト](publishing.md) と [検収記録](report.md) を確認する。YouTubeへの投稿はこのプロジェクトのコマンドに含まない。

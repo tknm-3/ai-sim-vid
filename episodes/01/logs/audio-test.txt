@@ -1,0 +1,4 @@
+shortA 0.0 qualStart 7.87
+shortA 7.87 qualRace 8.0
+shortA 15.87 qualEnd 7.13
+shortA duration 23.0

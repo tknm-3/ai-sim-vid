@@ -1,0 +1,12 @@
+fixed 6.78 15.29
+radii 7.14 14.35
+prior 9.99 15.64
+child 6.39 8.83
+rules 10.25 14.58
+evo 5.64 7.16
+replay 6.7 9.01
+progress 7.57 10.07
+overlay 6.24 7.59
+final 6.18 8.49
+reference 7.13 10.55
+budget 8.7 14.14

@@ -1,0 +1,42 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI発明実験室　01 ｜ タイヤの形</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f4ed;color:#132435;font:16px/1.6 "Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif}header{background:#132435;color:white;padding:18px 5%}header div,main{width:min(1100px,92%);margin:auto}header div{width:min(1100px,100%);display:flex;justify-content:space-between;align-items:center;letter-spacing:.07em}b{color:#ffdb48}header span{font-size:14px}h1{font-size:clamp(24px,3.2vw,40px);line-height:1.34;margin:30px 0 18px;letter-spacing:-.04em}video,img{display:block;width:100%;background:#132435}video{max-height:68vh;aspect-ratio:16/9}a{color:#104fa3;font-weight:700;text-underline-offset:.21em}nav,section{display:flex;align-items:center;flex-wrap:wrap;gap:10px 22px}nav{margin:12px 0}button,.download{font:inherit;font-weight:bold;color:#132435;background:none;cursor:pointer;min-height:44px;border:0;padding:8px 12px;border-bottom:4px solid transparent}button[aria-pressed=true]{border-color:#ff6829}button:hover{background:#dde4e6}.download{display:inline-block;background:#ffdb48;text-decoration:none;padding:10px 24px;border:0}.right{margin-left:auto}h2{font-size:25px;margin:30px 0 12px;border-top:2px solid #132435;padding-top:24px}p{color:#405460;margin:12px 0}#en{min-height:3em;text-align:center;padding:6px 15px;background:#132435;color:white;font-size:clamp(16px,2.2vw,22px);font-weight:600;line-height:1.3}article{display:grid;grid-template-columns:1fr 1fr;gap:18px}footer{margin:36px 0 50px;color:#526371}#links{padding:12px 0}small{font-weight:normal}@media(max-width:650px){nav{gap:0;justify-content:space-between}button{padding:6px 3px;font-size:14px}.right{margin-left:0}.download{margin-top:8px}article{grid-template-columns:1fr}h1{margin-top:22px}header div{font-size:14px}header span{font-size:12px}section{gap:12px 16px}#en:empty{display:none}}
+</style>
+<header><div><strong><b>01　</b>AI 発明実験室</strong><span>公開前の確認用</span></div></header>
+<main>
+<h1>AIにタイヤの形を任せたら、やっぱり丸になるのか？</h1>
+<nav><button data-key="main">本編 3:55</button><button data-key="shortA">短尺A 0:23</button><button data-key="shortB">短尺B 0:39</button><button data-key="pilot">試写 0:15</button></nav>
+<video controls playsinline preload="metadata" id="movie" poster="thumbnail-B.png" src="main.mp4"></video>
+<div id="en" hidden></div>
+<section id="links"></section>
+<p id="note"></p>
+<h2>確認用ファイル</h2>
+<section><a class="download" download href="EP01.zip">第1話 一式を保存 ↓</a><a href="publishing.md" download>投稿文・タイトル案</a><a href="trials.csv" download>試行別 CSV</a><a href="report.md" download>実験・検収報告</a><a href="checks.json" download>動画検査 JSON</a></section>
+<p>ZIPには動画4本、日英字幕、台本、サムネイル、検証データ、ソース、制作スキルを収録しています。</p>
+<h2>サムネイル</h2><article><a href="thumbnail-A.png" download><img src="thumbnail-A.png" alt="変形タイヤと真円">A　どっちが速い？ ↓</a><a href="thumbnail-B.png" download><img src="thumbnail-B.png" alt="初代と最終世代の輪郭を重ねた図">B　丸になる？ ↓</a></article>
+<footer>ナレーション　VOICEVOX:四国めたん　｜　<a href="https://github.com/tknm-3/ai-sim-vid" rel="noreferrer">GitHub で実験手順を見る</a></footer>
+</main>
+<script>
+const video=document.getElementById('movie'),en=document.getElementById('en'),links=document.getElementById('links');
+const buttons=[...document.querySelectorAll('[data-key]')];
+let subtitles=[],show=false;
+const captions=()=>{const t=video.currentTime;en.textContent=show?(subtitles.find(c=>t>=c.s&&t<c.e)?.t||''):'';en.hidden=!show};
+const notes={main:'100世代の平地レースと、初めての段差テスト。日本語音声と焼き込み字幕付き。',shortA:'予選の8秒間。各車を同じ縮尺で追いかけます。',shortB:'平地首位の真円を、初見の3段へ。前輪に注目してください。',pilot:'無音の予備実験。第1・3・10世代の各首位を比較する15秒の試写です。'};
+let id='';
+async function choose(key){
+ video.pause();id=key;show=false;subtitles=[];captions();
+ for(const b of buttons)b.setAttribute('aria-pressed',b.dataset.key===key);
+ video.style.aspectRatio=key.startsWith('short')?'9 / 16':'16 / 9';
+ video.poster=key==='main'?'thumbnail-B.png':key+'.jpg';video.src=key+'.mp4';
+ document.getElementById('note').textContent=notes[key];
+ links.replaceChildren();
+ const download=(label,suffix)=>{const a=document.createElement('a');a.download=key+suffix;a.href=a.download;a.textContent=label;links.append(a)};
+ download('MP4を保存 ↓','.mp4');
+ if(key==='pilot')return;
+ download('日本語SRT','.ja.srt');download('英語SRT','.en.srt');download('日本語台本','.txt');
+ const toggle=document.createElement('button');toggle.className='right';toggle.textContent='英語字幕を表示';toggle.onclick=()=>{show=!show;toggle.textContent=show?'英語字幕を隠す':'英語字幕を表示';captions()};links.append(toggle);
+ const data=await (await fetch(key+'.en.json')).json();if(key===id)subtitles=data;
+}
+video.ontimeupdate=captions;for(const b of buttons)b.onclick=()=>choose(b.dataset.key);choose('main');
+</script></html>

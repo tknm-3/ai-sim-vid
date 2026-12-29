@@ -19,5 +19,6 @@ evaluate: step.so
 render:
 	python narrate.py
 	python edit.py
+	python thumbs.py
 check: test
 	python verify.py

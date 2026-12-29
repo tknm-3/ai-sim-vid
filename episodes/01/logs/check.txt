@@ -1,0 +1,17 @@
+python -m unittest -v test_lab
+test_baselines (test_lab.Lab.test_baselines) ... ok
+test_no_holdout_in_search (test_lab.Lab.test_no_holdout_in_search) ... ok
+test_parked (test_lab.Lab.test_parked) ... ok
+test_seed_and_native (test_lab.Lab.test_seed_and_native) ... ok
+test_shapes_and_start (test_lab.Lab.test_shapes_and_start) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.274s
+
+OK
+python verify.py
+{'runs': 192000, 'invalid_candidates': 0, 'label_check': 'pass'}
+pilot {'video': 'h264', 'width': 1920, 'height': 1080, 'frames': 450, 'seconds': 15.0, 'audio': None, 'bytes': 2865665, 'sha256': '78b817a047ca91f3378e506d4f5b8e2a6bf12a7b05e7973f4f463a789a6325f3', 'decode': 'pass'}
+shortA {'video': 'h264', 'width': 1080, 'height': 1920, 'frames': 690, 'seconds': 23.0, 'audio': 'aac', 'bytes': 1487181, 'sha256': '9da72c2fe4801bb68042bc3bcecc2d366b5af959193c9ae0219883a26ef4894a', 'decode': 'pass', 'cues_per_language': 7, 'peak_dBFS': -1.6881597924766498, 'waveform_r_min': 0.9996032004612996}
+shortB {'video': 'h264', 'width': 1080, 'height': 1920, 'frames': 1167, 'seconds': 38.9, 'audio': 'aac', 'bytes': 2628875, 'sha256': '689e432fc0dc6a68a7cf36eb156c088fec9dd953338558f2469f10a794a7a10a', 'decode': 'pass', 'cues_per_language': 11, 'peak_dBFS': -1.684941008064026, 'waveform_r_min': 0.9997103951241787}
+main {'video': 'h264', 'width': 1920, 'height': 1080, 'frames': 7043, 'seconds': 234.766667, 'audio': 'aac', 'bytes': 20860261, 'sha256': '55b4c253bd0db041df659aa79007e91ab5b6ab532d03cbd67334d85ed2e576eb', 'decode': 'pass', 'cues_per_language': 60, 'peak_dBFS': -1.696534218556067, 'waveform_r_min': 0.9998572351081174}

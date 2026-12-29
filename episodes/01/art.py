@@ -170,7 +170,7 @@ class Frame:
                     self.txt(a,top+33,str(k),28,GREY,f=2)
         self.c.restore()
 
-def race(f,items,sec,title,tag,caption,speed='×1',steps=(),credit=False):
+def race(f,items,sec,title,tag,caption,speed='×1',steps=(),credit=False,follow=False):
     """Shared metric camera for every lane, a common clock and identical scale."""
     poses=[a['states'][min(len(a['states'])-1,max(0,round(sec*C['hz'])))] for a in items]
     lo,hi=min(m[0,0] for m in poses),max(m[0,0] for m in poses)
@@ -182,7 +182,9 @@ def race(f,items,sec,title,tag,caption,speed='×1',steps=(),credit=False):
     right=1015 if v else 1885
     span=right-left
     scale=min((space-(175 if v else 59))/1.21,span/(max(hi-lo,0)+3.24))
-    if v:scale=max(scale, min(205,span/3.25))
+    if steps:scale=min(scale,128)
+    if follow and not v:scale=155
+    if v:scale=min((space-212)/1.15,span/3.35)
     f.header(title,tag,f'{sec:04.2f} s    {speed}',sec/8)
     for j,(item,m) in enumerate(zip(items,poses)):
         y=y0+j*space
@@ -191,23 +193,29 @@ def race(f,items,sec,title,tag,caption,speed='×1',steps=(),credit=False):
         name=item['label']
         d=m[0,0]
         anchor=(left+right)/2-((lo+hi)/2 if not v else d)*scale
-        if not steps and not v:
+        if not steps and not v and not follow:
             anchor=left+1.54*scale-lo*scale
+        if follow and not v:anchor=(left+right)/2-d*scale
         ground=y+space-57
         if steps:
-            ground+=scale*max([0]+[h for xx,h in steps if (lo if not v else d)>xx+.5])
+            ground+=scale*max(0,m[0,1]-.69)
         f.c.save()
-        top=y+(143 if v else 0)
+        top=y+(146 if v else 0)
         f.c.clipRect(sk.Rect.MakeLTRB(left,top,right,y+space-6))
         f.road(anchor,ground,scale,(left,top,right,y+space-6),steps)
         f.car(m,anchor,ground,scale,g,col)
         f.c.restore()
         if v:
-            f.wheel(104,y+69,52,g,0,col,icon=True)
+            f.rect(64,y+123,893,13,LIN,6)
+            f.rect(64,y+123,893*min(1,max(0,d)/25),13,col,6)
+            f.wheel(104,y+65,52,g,0,col,icon=True)
             f.txt(191,y+68,name,61,align='l',limit=380)
             f.txt(949,y+68,f'{d:.2f} m',62,INK,'r',1)
         else:
             f.rect(43,y+8,370,space-22,WHITE,15)
+            if follow:
+                f.rect(74,y+space-36,307,11,LIN,5)
+                f.rect(74,y+space-36,307*max(0,d)/25,11,col,5)
             f.wheel(109,y+space*.32,44,g,0,col,icon=True)
             f.txt(173,y+space*.32,name,48,INK,'l',limit=225)
             f.txt(230,y+space*.70,f'{d:.2f} m',58,INK,f=1,limit=335)
