@@ -1,0 +1,67 @@
+{
+  "plain": {
+    "mode": "plain",
+    "lower_N": 0.0,
+    "pizzas": 1,
+    "mass_kg": 10.0,
+    "hz": 300,
+    "status": "stalled",
+    "peak_m": 12.818943013890541,
+    "stall_s": 6.586666666666667,
+    "stop_s": null,
+    "box_on_shelf_s": null,
+    "end_s": 8.01
+  },
+  "single": {
+    "mode": "upper",
+    "lower_N": 120,
+    "pizzas": 1,
+    "mass_kg": 10.0,
+    "hz": 300,
+    "status": "delivered",
+    "peak_m": 43,
+    "stall_s": null,
+    "stop_s": 15.54,
+    "box_on_shelf_s": 16.69,
+    "end_s": 17.19
+  },
+  "both": {
+    "mode": "dual",
+    "lower_N": 120,
+    "pizzas": 1,
+    "mass_kg": 10.0,
+    "hz": 300,
+    "status": "delivered",
+    "peak_m": 43,
+    "stall_s": null,
+    "stop_s": 14.256666666666666,
+    "box_on_shelf_s": 15.406666666666666,
+    "end_s": 15.906666666666666
+  },
+  "extra": {
+    "mode": "upper",
+    "lower_N": 120,
+    "pizzas": 8,
+    "mass_kg": 13.5,
+    "hz": 300,
+    "status": "stalled",
+    "peak_m": 28.147988538801897,
+    "stall_s": 9.833333333333334,
+    "stop_s": null,
+    "box_on_shelf_s": null,
+    "end_s": 11.253333333333334
+  },
+  "rescue": {
+    "mode": "dual",
+    "lower_N": 120,
+    "pizzas": 8,
+    "mass_kg": 13.5,
+    "hz": 300,
+    "status": "delivered",
+    "peak_m": 43,
+    "stall_s": null,
+    "stop_s": 14.296666666666667,
+    "box_on_shelf_s": 15.446666666666667,
+    "end_s": 15.946666666666667
+  }
+}
