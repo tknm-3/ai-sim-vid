@@ -1,0 +1,11 @@
+{
+  "goal_deg": 121, "R_m": 4.0, "approach_m": 6.0, "g": 9.81,
+  "model_kg": 10.0, "motor_peak_W": 370, "free_mps": [10,20],
+  "mu": 1.0, "rr": 0.015, "hz": 600, "rescan_hz": [1200,2400],
+  "grid_s": 0.025, "up_window_s": [0,1.5], "down_window_s": [1.5,3],
+  "test_approach_m": 12.0,
+  "metric": "reach goal in rolling contact, then maximize final speed. On failure compare angle at loss of contact.",
+  "manual": {"power":[9,9],"speed":[0,9]},
+  "source": "https://www.fujiq.jp/attraction/takabisha.html",
+  "sourced_value_only": "maximum drop angle 121 degrees"
+}
