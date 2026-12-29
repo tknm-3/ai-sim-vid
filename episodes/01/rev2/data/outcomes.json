@@ -1,0 +1,74 @@
+{
+  "power": {
+    "up_s": 9,
+    "down_s": 9,
+    "status": "off",
+    "angle_deg": 112.75321181306593,
+    "time_s": 2.401666666666667,
+    "speed": 3.878609515957133,
+    "contact_acc": -0.033238716774278476
+  },
+  "speed": {
+    "up_s": 0,
+    "down_s": 9,
+    "status": "off",
+    "angle_deg": 116.0491685184116,
+    "time_s": 2.565,
+    "speed": 4.143498147117137,
+    "contact_acc": -0.01584161824640251
+  },
+  "once": {
+    "up_s": 0.825,
+    "down_s": 9,
+    "status": "off",
+    "angle_deg": 120.85004589271813,
+    "time_s": 2.3733333333333335,
+    "speed": 4.468307164782179,
+    "contact_acc": -0.03905652514549818
+  },
+  "twice": {
+    "up_s": 0.775,
+    "down_s": 1.975,
+    "status": "clear",
+    "angle_deg": 121.0,
+    "time_s": 2.37,
+    "speed": 4.65145056276088,
+    "contact_acc": 0.35355819981038117
+  },
+  "blind_power": {
+    "up_s": 9,
+    "down_s": 9,
+    "status": "off",
+    "angle_deg": 117.60431874910104,
+    "time_s": 3.0483333333333333,
+    "speed": 4.245710136532898,
+    "contact_acc": -0.03907574725044771
+  },
+  "blind_speed": {
+    "up_s": 0,
+    "down_s": 9,
+    "status": "clear",
+    "angle_deg": 121.0,
+    "time_s": 2.9650000000000003,
+    "speed": 7.032539760061098,
+    "contact_acc": 7.299456572841363
+  },
+  "blind_once": {
+    "up_s": 0.825,
+    "down_s": 9,
+    "status": "clear",
+    "angle_deg": 121.0,
+    "time_s": 2.726666666666667,
+    "speed": 7.328919898499067,
+    "contact_acc": 8.36614660758593
+  },
+  "blind_twice": {
+    "up_s": 0.775,
+    "down_s": 1.975,
+    "status": "clear",
+    "angle_deg": 121.0,
+    "time_s": 2.835,
+    "speed": 5.754578584896816,
+    "contact_acc": 3.208326198213502
+  }
+}
