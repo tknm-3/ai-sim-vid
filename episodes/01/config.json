@@ -1,0 +1,14 @@
+{
+  "units": "m, kg, s, radians unless degrees specified",
+  "hz": 180, "seconds": 8, "iterations": 16, "gravity": 9.81,
+  "radius": 0.4, "wheel_mass": 0.65, "body_mass": 4.0,
+  "wheelbase": 1.56, "body_size": [2.08,0.24], "axle_drop": 0.29,
+  "friction": 1.0, "motor_rate": 8.2, "torque_limit": 3.3,
+  "min_gene": 0.18, "rays": 12, "angles_deg": [0,11,23],
+  "seeds": [1711,2903,4537,6911,8821], "random_offset": 100000,
+  "pilot": {"seed":417,"n":16,"generations":10,"elite":1,"parents":4},
+  "search": {"n":64,"generations":100,"elite":4,"parents":16},
+  "mutation_sd": 0.085, "mutation_probability": 0.55,
+  "max_penetration_m": 0.04, "max_speed": 30,
+  "holdout": {"angle_deg": 37, "steps_x_height_m": [[5.5,0.16],[10.5,0.41],[15.5,0.75]]}
+}

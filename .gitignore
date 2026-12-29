@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.so
+*.pyc
+build/
+*.mp4
+*.wav
+*.mp3
+.local/
