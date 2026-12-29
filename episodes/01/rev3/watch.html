@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>高飛車のピザ配達｜発明実験室 #01</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fffaf0;color:#162036;font:16px/1.65 'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif}header{background:#162036;color:white}
+main,.bar{width:min(1040px,92%);margin:auto}.bar,nav,.wrap,section{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.bar{justify-content:space-between;padding:13px 0;font-weight:800}.bar span{font-size:14px;font-weight:500}.badge{font:900 17px/1.4 'DejaVu Sans',sans-serif;background:#ffdc46;color:#162036;display:inline-block;transform:rotate(-4deg);padding:1px 10px;margin-right:12px}
+h1{font-size:clamp(25px,3.5vw,40px);line-height:1.23;letter-spacing:-.04em;margin:25px 0 18px;overflow-wrap:anywhere}nav{justify-content:space-between;margin-bottom:13px}
+button,.cta{color:inherit;background:none;border:none;font:inherit;font-weight:750;cursor:pointer;min-height:43px;padding:6px 12px}.wrap{gap:3px}
+button[aria-pressed=true]{background:#162036;color:white;border-radius:6px}.langs{border:2px solid #162036;border-radius:9px;padding:3px;background:white}.langs button{border-radius:4px;font-size:15px;min-height:36px;line-height:1.23}
+.langs button[aria-pressed=true]{background:#ffdc46;color:#162036}.langs.disabled{display:none}button:hover{background:#d4eafa}
+video{display:block;background:#10162a;object-fit:contain;height:auto;max-height:65svh;width:100%;aspect-ratio:16/9}video.tall{height:min(69svh, 178vw);aspect-ratio:auto}
+section{gap:10px 22px}a{color:#084f94;font-weight:700;text-underline-offset:.23em}.cta{background:#ffdc46;border:2px solid #162036;text-decoration:none;border-radius:5px;box-shadow:3px 3px #162036;padding:7px 16px;color:#162036;display:inline-block}#links{margin:14px 0}#note{font-weight:700}p{color:#405061;margin:8px 0 14px}h2{font-size:23px;margin:30px 0 12px;padding-top:18px;border-top:2px solid #162036}
+article{display:grid;grid-template-columns:1fr 1fr;gap:18px}article img{width:100%;display:block;margin:0 0 5px;border:2px solid #162036}footer{font-size:14px;margin:30px 0 48px;color:#535f73}footer p{margin:6px 0}
+@media(max-width:650px){nav{gap:8px;justify-content:center}.wrap{justify-content:space-between;width:100%}.wrap button{padding:5px 9px;font-size:15px}.langs button{flex:1}.bar{font-size:15px}.bar span{font-size:12px}h1{margin:17px 0 10px;font-size:clamp(21px,6.3vw,30px)}.badge{font-size:14px;margin-right:5px}section{gap:11px 16px}#links{font-size:14px}p{font-size:15px}article{gap:10px}button{min-height:38px}h2{font-size:20px;margin-top:22px;padding-top:15px}footer{margin-bottom:28px}.cta{padding:6px 11px}}
+#chapters{gap:8px;margin:10px 0 6px;display:flex;flex-wrap:wrap}#chapters button{min-height:37px;border:1.5px solid #162036;color:#162036;border-radius:22px;font-size:14px;line-height:1.15;padding:6px 13px;background:#fff;font-weight:650}#chapters button:hover{background:#ffdc46}#chapters button:before{content:'▶';font-size:11px;margin-right:5px}@media(max-width:650px){#chapters{gap:5px}#chapters button{font-size:13px;padding:6px 9px}}details{margin:16px 0}details img{width:100%;margin:10px 0 0;border:2px solid #162036}summary{font-weight:bold;cursor:pointer}
+</style></head>
+<body>
+<header><div class="bar"><strong><i class="badge">01</i> 発明実験室</strong><span>公開前の試写室</span></div></header>
+<main>
+<h1>高飛車の頂上にピザを届けろ！</h1>
+<nav aria-label="動画選択">
+<div class="wrap"><button data-key="summit">本編</button><button data-key="tires">短尺 A</button><button data-key="eight">短尺 B</button><button data-key="pilot3">無音試写</button></div>
+<div class="wrap langs"><button data-lang="ja">日本語音声</button><button data-lang="en" lang="en">English dub</button></div>
+</nav>
+<video controls playsinline preload="metadata" id="movie" src="summit-ja.mp4" poster="tower-ja-A.png"></video>
+<section id="chapters" aria-label="見たい場面へ移動"></section>
+<section id="links"></section><p id="note" aria-live="polite"></p>
+<p><strong>箱が台に残れば成功。</strong> 富士急ハイランド「高飛車」の写真と公表値から作った、急降下部分を逆走するシミュレーションです。受け取り台は架空です。</p>
+<details><summary>成功と失敗の判定を並べて見る</summary><img src="delivery.jpg" alt="左はピザがない空の台。右は車が停車して箱を置き終わった台。"><p>車が頂上で停止し、ピザ箱を移したあと、台の上に0.5秒残れば成功です。</p></details>
+<h2>制作データ</h2>
+<section><a class="cta download" download href="Takabisha.zip">日英版をまとめて保存 ↓</a>
+<a href="summit-post.md" download>タイトル案・投稿文</a><a href="summit-report.md" download>実験と編集の記録</a><a href="bench.json" download>AI検証</a><a href="benchmark.csv" download>全400走</a><a href="tower-checks.json" download>動画検査</a></section>
+<h2>サムネイル</h2><article id="thumbs"></article>
+<footer><p>写真　<a href="https://commons.wikimedia.org/wiki/File:Takabisha_1.jpg">Takabisha 1</a> © Dick Thomas Johnson ／ <a href="https://commons.wikimedia.org/wiki/File:TAKABISHA_-_Fuji-q_(15426242118).jpg">TAKABISHA - Fuji-q</a> © Cesar I. Martins<br>両写真とも <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>。動画とサムネイル用に切り抜き、文字や図を重ねました。</p><p>日本語　VOICEVOX:ずんだもん ／ VOICEVOX:四国めたん<br>English　Kokoro 82M · am_fenrir / af_heart</p>
+<p>各動画には選択した言語の字幕を焼き込んであります。SRTは選んだ動画の長さに合わせたものです。</p>
+<p><a href="round2.html">旧版の変速実験を見る</a></p></footer>
+</main>
+<script>
+const q=s=>document.querySelector(s),all=s=>document.querySelectorAll(s),v=q('#movie');
+const titles={summit:'AIとピザ8枚の挑戦',tires:'1枚を運ぶ仕組み',eight:'半々とAIの対決',pilot3:'受け取り判定の無音試写'};
+const dur={summit:['1:25','1:22'],tires:['0:28','0:27'],eight:['0:42','0:40'],pilot3:['0:15','0:15']};
+let key='summit',lang=location.hash==='#en'?'en':'ja';
+const jumps=TIMINGS;
+function show(){
+ const pilot=key==='pilot3',en=lang==='en',name=pilot?key:key+'-'+lang;
+ all('[data-key]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.key===key));
+ all('[data-lang]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.lang===lang));
+ q('.langs').classList.toggle('disabled',pilot);
+ v.pause();v.classList.toggle('tall',key!=='summit'&&!pilot);
+ v.poster=key==='summit'?'tower-'+lang+'-A.png':name+'.jpg';
+ v.src=name+'.mp4';v.load();
+ const ch=q('#chapters'); ch.replaceChildren();
+ for(const [label,time] of jumps[name]){
+    const btn=document.createElement('button');btn.textContent=label;
+    btn.onclick=()=>{v.currentTime=time;v.play().catch(()=>{});};ch.append(btn);
+ }
+ const a=(suffix,label,cls='')=>'<a class="'+cls+'" download href="'+name+suffix+'">'+label+'</a>';
+ q('#note').textContent=titles[key]+'　'+dur[key][+en]+(pilot?'':'　'+(en?'英語版':'日本語版'));
+ q('#links').innerHTML=a('.mp4','MP4 を保存 ↓','cta')+(pilot?'':a('.txt','台本')+a('.ja.srt','日本語 SRT')+a('.en.srt','英語 SRT'));
+ q('#thumbs').innerHTML=['A','B'].map(c=>{const p='tower-'+lang+'-'+c+'.png';return '<a href="'+p+'" download><img alt="サムネイル '+c+'" src="'+p+'">'+c+' 案を保存 ↓</a>'}).join('');
+}
+all('[data-key]').forEach(x=>x.onclick=()=>{if(key!==x.dataset.key){key=x.dataset.key;show()}});
+all('[data-lang]').forEach(x=>x.onclick=()=>{if(lang!==x.dataset.lang){lang=x.dataset.lang;location.hash=lang;show()}});
+show()
+</script></body></html>

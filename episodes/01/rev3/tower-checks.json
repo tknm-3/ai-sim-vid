@@ -1,0 +1,90 @@
+{
+  "tires-ja": {
+    "dim": [
+      1080,
+      1920
+    ],
+    "frames": 836,
+    "duration": 27.866667,
+    "audio": "AAC 48k",
+    "full_decode": true,
+    "min_shot_correlation": 0.99981,
+    "peak": 0.7831,
+    "captions": 10
+  },
+  "tires-en": {
+    "dim": [
+      1080,
+      1920
+    ],
+    "frames": 818,
+    "duration": 27.266667,
+    "audio": "AAC 48k",
+    "full_decode": true,
+    "min_shot_correlation": 0.99935,
+    "peak": 0.7825,
+    "captions": 10
+  },
+  "pilot3": {
+    "dim": [
+      1920,
+      1080
+    ],
+    "frames": 450,
+    "duration": 15.0,
+    "audio": null,
+    "full_decode": true
+  },
+  "summit-ja": {
+    "dim": [
+      1920,
+      1080
+    ],
+    "frames": 2562,
+    "duration": 85.4,
+    "audio": "AAC 48k",
+    "full_decode": true,
+    "min_shot_correlation": 0.99957,
+    "peak": 0.785,
+    "captions": 33
+  },
+  "summit-en": {
+    "dim": [
+      1920,
+      1080
+    ],
+    "frames": 2459,
+    "duration": 81.966667,
+    "audio": "AAC 48k",
+    "full_decode": true,
+    "min_shot_correlation": 0.99914,
+    "peak": 0.7825,
+    "captions": 33
+  },
+  "eight-ja": {
+    "dim": [
+      1080,
+      1920
+    ],
+    "frames": 1252,
+    "duration": 41.733333,
+    "audio": "AAC 48k",
+    "full_decode": true,
+    "min_shot_correlation": 0.99958,
+    "peak": 0.786,
+    "captions": 15
+  },
+  "eight-en": {
+    "dim": [
+      1080,
+      1920
+    ],
+    "frames": 1202,
+    "duration": 40.066667,
+    "audio": "AAC 48k",
+    "full_decode": true,
+    "min_shot_correlation": 0.99914,
+    "peak": 0.7866,
+    "captions": 15
+  }
+}
