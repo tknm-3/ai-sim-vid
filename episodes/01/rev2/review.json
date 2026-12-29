@@ -1,0 +1,90 @@
+{
+  "pizza-ja": {
+    "dim": [
+      1920,
+      1080
+    ],
+    "frames": 2263,
+    "duration": 75.433333,
+    "audio": "AAC 48k",
+    "full_decode": true,
+    "min_shot_correlation": 0.99933,
+    "peak": 0.7848,
+    "captions": 30
+  },
+  "pizza-en": {
+    "dim": [
+      1920,
+      1080
+    ],
+    "frames": 2031,
+    "duration": 67.7,
+    "audio": "AAC 48k",
+    "full_decode": true,
+    "min_shot_correlation": 0.99936,
+    "peak": 0.7857,
+    "captions": 30
+  },
+  "pilot2": {
+    "dim": [
+      1920,
+      1080
+    ],
+    "frames": 450,
+    "duration": 15.0,
+    "audio": null,
+    "full_decode": true
+  },
+  "rematch-ja": {
+    "dim": [
+      1080,
+      1920
+    ],
+    "frames": 1303,
+    "duration": 43.433333,
+    "audio": "AAC 48k",
+    "full_decode": true,
+    "min_shot_correlation": 0.99938,
+    "peak": 0.7867,
+    "captions": 17
+  },
+  "rematch-en": {
+    "dim": [
+      1080,
+      1920
+    ],
+    "frames": 1143,
+    "duration": 38.1,
+    "audio": "AAC 48k",
+    "full_decode": true,
+    "min_shot_correlation": 0.9993,
+    "peak": 0.7854,
+    "captions": 17
+  },
+  "sprint-ja": {
+    "dim": [
+      1080,
+      1920
+    ],
+    "frames": 651,
+    "duration": 21.7,
+    "audio": "AAC 48k",
+    "full_decode": true,
+    "min_shot_correlation": 0.99968,
+    "peak": 0.7855,
+    "captions": 9
+  },
+  "sprint-en": {
+    "dim": [
+      1080,
+      1920
+    ],
+    "frames": 610,
+    "duration": 20.333333,
+    "audio": "AAC 48k",
+    "full_decode": true,
+    "min_shot_correlation": 0.99961,
+    "peak": 0.7837,
+    "captions": 9
+  }
+}
